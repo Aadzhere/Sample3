@@ -1,0 +1,21 @@
+git branch <branch name>-->to create branch
+
+git branch -a-->to show all branches
+
+echo <yolo> <branch name> branch>test.txt--->to create test.txt file and writing yolo in it
+
+git branch--->to check on which branch we are in
+
+git add .--->to track files
+
+git status-->to check which files are tracked
+
+git commit -m <"test file into feature branch">---->to commit the file
+
+git switch <branch name>--->to switch branch
+
+git merge <branch name>--->to merge the files of same name in the branch
+
+type <file name>---->to check the contents in the file
+
+git push origin <branch name>--->to push the files into remote rep(global repository)
